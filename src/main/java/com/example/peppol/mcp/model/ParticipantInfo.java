@@ -28,6 +28,7 @@ public class ParticipantInfo
   private String smpUrl;
   private boolean registered;
   private String message;
+  private String errorCode;
 
   public String getParticipantId ()
   {
@@ -79,6 +80,11 @@ public class ParticipantInfo
     this.message = v;
   }
 
+  public void setErrorCode (final String v)
+  {
+    this.errorCode = v;
+  }
+
   @NonNull
   public IJsonObject getAsJson ()
   {
@@ -92,6 +98,8 @@ public class ParticipantInfo
     ret.add ("registered", registered);
     if (message != null)
       ret.add ("message", message);
+    if (errorCode != null)
+      ret.add ("errorCode", errorCode);
     return ret;
   }
 }

@@ -91,6 +91,8 @@ public final class PeppolSmpToolsTest
     assertFalse (aResult.isError ().booleanValue ());
     final String sContent = ((McpSchema.TextContent) aResult.content ().get (0)).text ();
     assertTrue ("Expected registered=false for non-existent participant", sContent.contains ("\"registered\":false"));
+    assertTrue ("Expected errorCode=participant-not-found: " + sContent,
+                sContent.contains ("\"errorCode\":\"participant-not-found\""));
   }
 
   @Test

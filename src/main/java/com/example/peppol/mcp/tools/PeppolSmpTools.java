@@ -101,13 +101,16 @@ public class PeppolSmpTools
     }
     catch (final SMPDNSResolutionException ex)
     {
+      if (ex.getErrorCode () != SMPDNSResolutionException.EErrorCode.PARTICIPANT_NOT_REGISTERED)
+        throw ex;
       ret.setParticipantId (sPID);
       ret.setRegistered (false);
+      ret.setErrorCode (ex.getErrorCode ().getID ());
       ret.setMessage ("Participant " +
                       sPID +
                       " is not registered on the Peppol " +
                       m_eNetwork.name () +
-                      " network (DNS lookup failed)");
+                      " network");
     }
     return ret;
   }
