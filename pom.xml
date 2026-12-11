@@ -65,7 +65,7 @@
 
   <properties>
     <logback.version>1.6.8</logback.version>
-    <mcp-sdk.version>2.2.0</mcp-sdk.version>
+    <mcp-sdk.version>2.2.1</mcp-sdk.version>
     <picocli.version>4.7.7</picocli.version>
 
     <peppol-commons.version>13.4.1</peppol-commons.version>
@@ -84,7 +84,7 @@
       <dependency>
         <groupId>org.glassfish.jaxb</groupId>
         <artifactId>jaxb-bom</artifactId>
-        <version>4.0.9</version>
+        <version>4.0.10</version>
         <type>pom</type>
         <scope>import</scope>
       </dependency>
