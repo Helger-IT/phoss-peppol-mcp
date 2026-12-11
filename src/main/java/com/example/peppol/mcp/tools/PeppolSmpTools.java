@@ -101,7 +101,7 @@ public class PeppolSmpTools
     }
     catch (final SMPDNSResolutionException ex)
     {
-      if (ex.getErrorCode () != SMPDNSResolutionException.EErrorCode.PARTICIPANT_NOT_REGISTERED)
+      if (!ex.getErrorCode ().isParticipantUnknown ())
         throw ex;
       ret.setParticipantId (sPID);
       ret.setRegistered (false);

@@ -80,6 +80,11 @@ public class ParticipantInfo
     this.message = v;
   }
 
+  public String getErrorCode ()
+  {
+    return errorCode;
+  }
+
   public void setErrorCode (final String v)
   {
     this.errorCode = v;
