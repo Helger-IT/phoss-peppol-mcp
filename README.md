@@ -155,6 +155,9 @@ Other CLI options: `--help`, `--version`.
 
 # News and noteworthy
 
+v0.9.1 - 2026-12-11
+* Tool `lookup_peppol_participant` now reports `registered: false` only if the participant is not registered in the SML; other DNS errors are returned as tool errors (see [#1](https://github.com/Helger-IT/phoss-peppol-mcp/issues/1))
+
 v0.9.0 - 2026-09-23
 * Updated to peppol-commons v13
 
