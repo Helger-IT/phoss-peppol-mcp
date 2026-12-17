@@ -64,7 +64,7 @@
   </developers>
 
   <properties>
-    <logback.version>1.6.8</logback.version>
+    <logback.version>1.6.10</logback.version>
     <mcp-sdk.version>2.2.1</mcp-sdk.version>
     <picocli.version>4.7.7</picocli.version>
 
